@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in</title>
+</head>
+<body>
+    <h1>Log in</h1>
+
+    <div>
+        <form method="post" action="/user/login">
+
+            <label for="email">email:</label>
+            <input type="text" name="email" required>
+
+            </br>
+             </br>
+
+            <label for="password">password:</label>
+            <input type="text" name="password" required>
+
+             </br>
+              </br>
+
+            <button type="submit">Log in</button>
+        </form>
+    </div>
+
+    <div>
+        <% if (locals.error) { %>
+           <p><%= error %></p>
+        <% } %>
+    </div>
+</body>
+</html>
