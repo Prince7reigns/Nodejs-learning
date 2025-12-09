@@ -27,7 +27,7 @@ app.use('/',staticRouter)
 app.use('/user',userRouter)
 
 
-connectToMongoDB('mongodb://127.0.0.1:27017/short-url')
+connectToMongoDB('url/short-url') //add ur url
 .then(()=>console.log('Your MongoDb is Connected'))
 
 
